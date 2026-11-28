@@ -78,6 +78,12 @@
       "key": "contact",
       "city": "both",
       "file": "ig/auto/2026-11-27-contact.jpg"
+    },
+    {
+      "date": "2026-11-28",
+      "key": "looking-london",
+      "city": "london",
+      "file": "ig/auto/2026-11-28-looking-london.jpg"
     }
   ]
 }
