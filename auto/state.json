@@ -102,6 +102,12 @@
       "key": "available-london",
       "city": "london",
       "file": "ig/auto/2026-12-01-available-london.jpg"
+    },
+    {
+      "date": "2026-12-02",
+      "key": "how",
+      "city": "both",
+      "file": "ig/auto/2026-12-02-how.jpg"
     }
   ]
 }
