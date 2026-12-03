@@ -108,6 +108,12 @@
       "key": "how",
       "city": "both",
       "file": "ig/auto/2026-12-02-how.jpg"
+    },
+    {
+      "date": "2026-12-03",
+      "key": "looking-madrid",
+      "city": "madrid",
+      "file": "ig/auto/2026-12-03-looking-madrid.jpg"
     }
   ]
 }
