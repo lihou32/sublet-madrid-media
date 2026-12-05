@@ -120,6 +120,12 @@
       "key": "trust",
       "city": "both",
       "file": "ig/auto/2026-12-04-trust.jpg"
+    },
+    {
+      "date": "2026-12-05",
+      "key": "who",
+      "city": "both",
+      "file": "ig/auto/2026-12-05-who.jpg"
     }
   ]
 }
