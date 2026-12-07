@@ -132,6 +132,12 @@
       "key": "two-cities",
       "city": "both",
       "file": "ig/auto/2026-12-06-two-cities.jpg"
+    },
+    {
+      "date": "2026-12-07",
+      "key": "offering",
+      "city": "both",
+      "file": "ig/auto/2026-12-07-offering.jpg"
     }
   ]
 }
