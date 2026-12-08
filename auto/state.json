@@ -138,6 +138,12 @@
       "key": "offering",
       "city": "both",
       "file": "ig/auto/2026-12-07-offering.jpg"
+    },
+    {
+      "date": "2026-12-08",
+      "key": "contact",
+      "city": "both",
+      "file": "ig/auto/2026-12-08-contact.jpg"
     }
   ]
 }
