@@ -150,6 +150,12 @@
       "key": "looking-london",
       "city": "london",
       "file": "ig/auto/2026-12-09-looking-london.jpg"
+    },
+    {
+      "date": "2026-12-10",
+      "key": "leaving-january",
+      "city": "both",
+      "file": "ig/auto/2026-12-10-leaving-january.jpg"
     }
   ]
 }
